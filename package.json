@@ -1,0 +1,7 @@
+{
+  "name": "@papidev/toolkit",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Agent skills and CI actions shared by all Papidev repositories.",
+  "files": ["skills"]
+}
