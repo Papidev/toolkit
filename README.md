@@ -4,7 +4,7 @@ Agent skills and CI actions shared by all [Papidev](https://github.com/Papidev) 
 
 ## Agent rules
 
-`global/AGENTS.md` holds the shared agent rules. Each repository's `AGENTS.md` asks agents to also follow `node_modules/@papidev/toolkit/global/AGENTS.md`, so the rules reach every agent, including in CI and in the cloud. Locally, the global rules file of every agent imports it and adds its own framework- and agent-specific rules.
+`global/AGENTS.md` holds the shared agent rules. Each repository's `AGENTS.md` asks agents to also follow `node_modules/@papidev/toolkit/global/AGENTS.md`, so the rules reach every agent, including in CI and in the cloud.
 
 ## Agent skills
 
