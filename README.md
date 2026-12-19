@@ -2,6 +2,10 @@
 
 Agent skills and CI actions shared by all [Papidev](https://github.com/Papidev) repositories, such as Spencer, mira-admin and mira-explorer. This repository is public: never put secrets here.
 
+## Agent rules
+
+`global/AGENTS.md` holds the shared agent rules. Each repository's `AGENTS.md` asks agents to also follow `node_modules/@papidev/toolkit/global/AGENTS.md`, so the rules reach every agent, including in CI and in the cloud. Locally, the same file is linked as the global rules file for every agent.
+
 ## Agent skills
 
 `skills/` holds the generic core of the agent skills:
